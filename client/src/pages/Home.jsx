@@ -27,6 +27,9 @@ export const Home = () => {
                             />
                         </p>
                         <div className="btn btn-group">
+                             <a href="/register">
+                                <button className="btn secondary">Sign Up</button>
+                            </a>
                             <a target="_blank" href="https://www.youtube.com/@codevehicle">
                                 <button className="btn secondary-btn">Visit YouTube</button>
                             </a>
